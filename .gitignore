@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models/tokenizers
+save_my_model/
+save_my_tokenizer/
+test-trainer/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
